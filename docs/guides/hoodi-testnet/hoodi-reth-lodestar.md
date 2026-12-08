@@ -212,7 +212,7 @@ Press `Ctrl` + `C` to stop showing those messages.
 
 ### Requesting testnet funds
 
-Requesting or obtaining enough Hoodi ETH to perform your validator deposit can be challenging. We suggest you use the EthStaker #cheap-hoodi-validator free process. Join the [EthStaker Discord server](https://dsc.gg/ethstaker) and use the `/cheap-hoodi-deposit` slash command (start typing the command and it will show up above your input box). From there, follow the instructions from the bot. As an alternative, you can try obtaining 32 Hoodi ETH from this great faucet on https://hoodi-faucet.pk910.de/ . Hoodi ETH was also distributed to many people who previously interacted with the Holesky network. You might already have some Hoodi ETH in your wallet if you used Holesky so check first.
+Requesting or obtaining enough Hoodi ETH to perform your validator deposit can be challenging. We suggest you use the EthStaker #cheap-hoodi-validator free process. Join the [EthStaker Discord server](https://dsc.gg/ethstaker) and use the `/cheap-hoodi-deposit` slash command (start typing the command and it will show up above your input box). From there, follow the instructions from the bot. As an alternative, you can try obtaining 32 Hoodi ETH from this great faucet on https://hoodi-faucet.pk910.de/ , or use https://faucets.dev/faucet/hoodi (no-signup daily faucet with optional bulk delivery for 32+ Hoodi ETH). Hoodi ETH was also distributed to many people who previously interacted with the Holesky network. You might already have some Hoodi ETH in your wallet if you used Holesky so check first.
 
 ## Adding a validator
 
