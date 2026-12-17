@@ -54,4 +54,4 @@ Replace the NUC base plate and secure the four retaining screws... and that's it
 
 All you need to do now is plug in the power cable and press the power button to turn it on 🥳
 
-To install the validator software, check out the [Linux installation guide](/tutorials/installing-linux).
+Next, install an operating system. EthStaker recommends [Debian](https://www.debian.org/download) to new users, because it patches the kernel more quickly and is better at keeping up with the slew of AI-assisted vulnerability discoveries that started in 2026. If you prefer Ubuntu, check out the [Ubuntu installation guide](/tutorials/installing-ubuntu).

@@ -6,6 +6,9 @@
 /ethstaker-knowledge-base  /
 /ethstaker-knowledge-base/:splat  /:splat
 
+# renamed pages
+/tutorials/installing-linux  /tutorials/installing-ubuntu  301
+
 # removed translations -> English at same path
 /en/*  /:splat  301
 /es/*  /:splat  301
