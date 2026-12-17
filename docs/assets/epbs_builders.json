@@ -79,6 +79,13 @@
           "trustless_bids": true,
           "trusted_bids": true
         },
+        {
+          "name": "Zeus",
+          "url": "https://hoodi.zeusrelay.xyz",
+          "trustless_bids": false,
+          "trusted_bids": true
+        },
+        {
           "name": "pk910",
           "url": "https://builder-hoodi.pk910.de",
           "trustless_bids": true,
