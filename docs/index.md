@@ -81,7 +81,7 @@
 * [Node health checks](scaled-node-operators/node-health-checks)
 * [On-Call/Incidence response](scaled-node-operators/on-call-incidence-response)
 * [Alerting at scale](scaled-node-operators/alerting-at-scale)
-* [MEV at scale](scaled-node-operators/mev-at-scale)
+* [ePBS at scale](scaled-node-operators/epbs-at-scale)
 * [Updates at scale](scaled-node-operators/updates-at-scale)
 * [Resource scaling](scaled-node-operators/resource-scaling)
 * [Key management at scale](scaled-node-operators/key-management-at-scale)

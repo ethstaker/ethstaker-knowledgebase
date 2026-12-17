@@ -153,7 +153,7 @@ nav:
     - Node health checks: scaled-node-operators/node-health-checks.md
     - On-Call/Incidence response: scaled-node-operators/on-call-incidence-response.md
     - Alerting at scale: scaled-node-operators/alerting-at-scale.md
-    - MEV at scale: scaled-node-operators/mev-at-scale.md
+    - ePBS at scale: scaled-node-operators/epbs-at-scale.md
     - Updates at scale: scaled-node-operators/updates-at-scale.md
     - Resource scaling: scaled-node-operators/resource-scaling.md
     - Key management at scale: scaled-node-operators/key-management-at-scale.md

@@ -70,7 +70,7 @@ An unbiased, open-source collection of useful information and concepts about Eth
 
 * [what-is-a-scaled-node-operator.md](scaled-node-operators/what-is-a-scaled-node-operator.md "mention")
 * [alerting-at-scale.md](scaled-node-operators/alerting-at-scale.md "mention")
-* [mev-at-scale.md](scaled-node-operators/mev-at-scale.md "mention")
+* [epbs-at-scale.md](scaled-node-operators/epbs-at-scale.md "mention")
 * [key-management-at-scale.md](scaled-node-operators/key-management-at-scale.md "mention")
 * [monitoring-at-scale.md](scaled-node-operators/monitoring-at-scale.md "mention")
 * [node-health-checks.md](scaled-node-operators/node-health-checks.md "mention")

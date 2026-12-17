@@ -20,3 +20,8 @@
   from = "/guides/legacy-guides/prepare-for-the-merge/*"
   to = "/validator-clients/epbs/"
   status = 301
+
+[[redirects]]
+  from = "/scaled-node-operators/mev-at-scale/*"
+  to = "/scaled-node-operators/epbs-at-scale/"
+  status = 301
