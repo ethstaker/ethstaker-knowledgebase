@@ -55,7 +55,7 @@ An unbiased, open-source collection of useful information and concepts about Eth
 * [consensus-clients.md](validator-clients/consensus-clients.md "mention")
 * [checkpoint-sync.md](validator-clients/checkpoint-sync.md "mention")
 * [validator-effectiveness.md](validator-clients/validator-effectiveness.md "mention")
-* [mev-boost.md](validator-clients/mev-boost.md "mention")
+* [epbs.md](validator-clients/epbs.md "mention")
 
 ### 🔑 Validator Keys
 

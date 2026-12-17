@@ -127,7 +127,7 @@ nav:
     - Consensus clients: validator-clients/consensus-clients.md
     - Checkpoint sync: validator-clients/checkpoint-sync.md
     - Validator effectiveness: validator-clients/validator-effectiveness.md
-    - MEV boost: validator-clients/mev-boost.md
+    - ePBS: validator-clients/epbs.md
   - Validator Keys: 
     - Secure key generation: validator-keys/secure-key-generation.md
     - Slashing protection: validator-keys/slashing-protection.md
@@ -177,7 +177,7 @@ nav:
       - Alerting: guides/monitoring-maintenance/alerting.md
       - Maintenance and Security: guides/monitoring-maintenance/security-maintenance.md
       - Migrate to a larger disk: guides/monitoring-maintenance/migrating-to-a-larger-disk.md
-    - MEV relay list: guides/MEV-relay-list.md
+    - ePBS relay list: guides/epbs-relay-list.md
   - Upgrades:
       - Pectra Features: upgrades/pectra-features.md
       - Glamsterdam Features: upgrades/glamsterdam-features.md

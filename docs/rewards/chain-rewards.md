@@ -9,7 +9,7 @@ Validators that participate in securing the [Beacon Chain](../../staking-glossar
 | [Sync Committee](../../staking-glossary#sync-committee) | [Consensus](../../staking-glossary#consensus-layer) | Every 2 years on average\*\*                                                               | 0.11008 ETH\*                                 |
 | [Slashing Reward](../../staking-glossary#slasher-node)  | [Consensus](../../staking-glossary#consensus-layer) | Very rarely included in Block Proposals                                                    | Up to 0.0625 ETH                              |
 | [Priority Fees](../../staking-glossary#priority-fees)   | [Execution](../../staking-glossary#execution-layer) | Included in every Block Proposal containing transactions                                   | Typically 0.01 to 0.1 ETH; very rarely 1+ ETH |
-| [MEV Rewards](../../staking-glossary#mev)               | [Execution](../../staking-glossary#execution-layer) | Also included in Block Proposals when using [MEV-boost](../../validator-clients/mev-boost) | Typically 0.01 to 0.1 ETH; very rarely 1+ ETH |
+| [MEV Rewards](../../staking-glossary#mev)               | [Execution](../../staking-glossary#execution-layer) | Also included in Block Proposals when using [ePBS](../../validator-clients/epbs) relays or builders | Typically 0.01 to 0.1 ETH; very rarely 1+ ETH |
 
 \*_Varies based on the total number of validators in the network. Estimate shown approximated for 435,000 active validators._
 

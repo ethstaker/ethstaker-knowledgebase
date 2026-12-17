@@ -47,7 +47,7 @@
 * [Consensus clients](validator-clients/consensus-clients)
 * [Checkpoint sync](validator-clients/checkpoint-sync)
 * [Validator effectiveness](validator-clients/validator-effectiveness)
-* [MEV boost](validator-clients/mev-boost)
+* [ePBS](validator-clients/epbs)
 
 ## 🔑 Validator Keys
 

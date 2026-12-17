@@ -13,7 +13,7 @@ Yes, but with small penalties. See [I'm worried about downtime](../help/downtime
 
 Yes! Withdrawals are now enabled on Ethereum :owl:
 
-If your validator proposes a block, then some of those rewards are immediately available to you in the form of [priority fees](../rewards/chain-rewards#priority-fees) and [MEV](../rewards/chain-rewards#mev) (if you are using an [MEV-Boost](../validator-clients/mev-boost) relay).
+If your validator proposes a block, then some of those rewards are immediately available to you in the form of [priority fees](../rewards/chain-rewards#priority-fees) and [MEV](../rewards/chain-rewards#mev) (if you are using an [ePBS](../validator-clients/epbs) relay or builder).
 
 To withdraw your full validator amount (not just the skimmed amount) you will be able to withdraw your ETH by exiting your validator and waiting in the [withdrawal queue](../staking-glossary#validator-queue). This process is different for each client, details for each can be found here: [How to exit a validator](../tutorials/how-to-exit-a-validator).
 
