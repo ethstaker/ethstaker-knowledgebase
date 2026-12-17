@@ -4,3 +4,24 @@
 
 [build.environment]
   PYTHON_VERSION = "3.14"
+
+# Pages renamed for Glamsterdam/ePBS; keep old links working
+[[redirects]]
+  from = "/validator-clients/mev-boost/*"
+  to = "/validator-clients/epbs/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/mev-relay-list/*"
+  to = "/guides/epbs-relay-list/"
+  status = 301
+
+[[redirects]]
+  from = "/guides/legacy-guides/prepare-for-the-merge/*"
+  to = "/validator-clients/epbs/"
+  status = 301
+
+[[redirects]]
+  from = "/scaled-node-operators/mev-at-scale/*"
+  to = "/scaled-node-operators/epbs-at-scale/"
+  status = 301

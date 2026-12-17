@@ -2,7 +2,10 @@
 
 Here is a list of ePBS relays for the Ethereum Mainnet network. These are in use after the Glamsterdam hardfork. To add one to your validator client configuration, simply copy and paste the desired relays to your validator client's builder URL parameter.
 
-No ePBS relays have been announced yet for Mainnet.
+Trustless bids are paid by the protocol from the builder's staked balance. Trusted bids are paid by the builder in the execution payload, so you have to trust the builder to pay. Trusted bids require an additional setting on your validator client, often `--builder-max-execution-payment` or `max_execution_payment` in its builder configuration, which caps how much it will accept this way. See [ePBS](../validator-clients/epbs.md) for your client's documentation.
+
+| Operator | Trustless bids | Trusted bids | Notes | Relay URL |
+|----------|----------------|--------------|-------|-----------|
 
 # MEV relay list for Mainnet
 
@@ -37,10 +40,7 @@ Selecting your relays **can be an important decision** for some stakers. You sho
 
 ## External relay monitoring
 
-* [censorship.pics](https://censorship.pics) by Toni Wahrstätter
 * [mevboost.pics](https://www.mevboost.pics/) by Toni Wahrstätter
-* [tornado.pics](https://tornado.pics) by Toni Wahrstätter
-* [MEV Watch](https://www.mevwatch.info/) by Labrys
 * [Relays](https://beaconcha.in/relays) from beaconcha.in
 * [Relay Scan](https://www.relayscan.io) from Chris Hager
 
@@ -48,37 +48,43 @@ Selecting your relays **can be an important decision** for some stakers. You sho
 
 Here is a list of ePBS relays for the Ethereum Hoodi test network. These are in use since the Glamsterdam hardfork. To add one to your validator client configuration, simply copy and paste the desired relays to your validator client's builder URL parameter.
 
-| Operator | Notes | Relay URL |
-|----------|-------|-----------|
-| [Aestus](https://hoodi.aestus.live/) | | `https://hoodi.aestus.live` |
-| [Bombora](https://hoodi.bombora.network/) | | `https://hoodi.bombora.network` |
-| [Flashbots](https://boost-relay-hoodi.flashbots.net/) | | `https://boost-relay-hoodi.flashbots.net` |
-| [nflaig](https://builder-hoodi.nflaig.dev/) | | `https://builder-hoodi.nflaig.dev` |
-| [Titan](https://hoodi.titanrelay.xyz/) | | `https://hoodi.titanrelay.xyz` |
-| [Ultra Sound](https://relay-hoodi.ultrasound.money/) | | `https://relay-hoodi.ultrasound.money` |
-| [Zeus](https://hoodi.zeusrelay.xyz/) | | `https://hoodi.zeusrelay.xyz` |
-| [pk910](https://builder-hoodi.pk910.de/) | | `https://builder-hoodi.pk910.de` |
+Trustless bids are paid by the protocol from the builder's staked balance. Trusted bids are paid by the builder in the execution payload, so you have to trust the builder to pay. Trusted bids require an additional setting on your validator client, often `--builder-max-execution-payment` or `max_execution_payment` in its builder configuration, which caps how much it will accept this way. See [ePBS](../validator-clients/epbs.md) for your client's documentation.
+
+| Operator | Trustless bids | Trusted bids | Notes | Relay URL |
+|----------|----------------|--------------|-------|-----------|
+| [Aestus](https://hoodi.aestus.live/) | ✅ | ✅ | | `https://hoodi.aestus.live` |
+| [Bombora](https://hoodi.bombora.network/) | ✅ | ✅ | | `https://hoodi.bombora.network` |
+| [Flashbots](https://boost-relay-hoodi.flashbots.net/) | ✅ | ✅ | | `https://boost-relay-hoodi.flashbots.net` |
+| [nflaig](https://builder-hoodi.nflaig.dev/) | ✅ | — | | `https://builder-hoodi.nflaig.dev` |
+| [Titan](https://hoodi.titanrelay.xyz/) | ✅ | ✅ | | `https://hoodi.titanrelay.xyz` |
+| [Ultra Sound](https://relay-hoodi.ultrasound.money/) | ✅ | ✅ | | `https://relay-hoodi.ultrasound.money` |
+| [Zeus](https://hoodi.zeusrelay.xyz/) | — | ✅ | | `https://hoodi.zeusrelay.xyz` |
+| [pk910](https://builder-hoodi.pk910.de/) | ✅ | — | | `https://builder-hoodi.pk910.de` |
 
 # ePBS relay list for Sepolia testnet
 
 Here is a list of ePBS relays for the Ethereum Sepolia test network. These are in use since the Glamsterdam hardfork. To add one to your validator client configuration, simply copy and paste the desired relays to your validator client's builder URL parameter.
 
-| Operator | Notes | Relay URL |
-|----------|-------|-----------|
-| [Bombora](https://sepolia.bombora.workers.dev/) | | `https://sepolia.bombora.workers.dev` |
-| [nflaig](https://builder-sepolia.nflaig.dev/) | | `https://builder-sepolia.nflaig.dev` |
-| [Titan](https://sepolia.titanrelay.xyz/) | | `https://sepolia.titanrelay.xyz` |
+Trustless bids are paid by the protocol from the builder's staked balance. Trusted bids are paid by the builder in the execution payload, so you have to trust the builder to pay. Trusted bids require an additional setting on your validator client, often `--builder-max-execution-payment` or `max_execution_payment` in its builder configuration, which caps how much it will accept this way. See [ePBS](../validator-clients/epbs.md) for your client's documentation.
+
+| Operator | Trustless bids | Trusted bids | Notes | Relay URL |
+|----------|----------------|--------------|-------|-----------|
+| [Bombora](https://sepolia.bombora.workers.dev/) | ✅ | ✅ | | `https://sepolia.bombora.workers.dev` |
+| [nflaig](https://builder-sepolia.nflaig.dev/) | ✅ | — | | `https://builder-sepolia.nflaig.dev` |
+| [Titan](https://sepolia.titanrelay.xyz/) | ✅ | ✅ | | `https://sepolia.titanrelay.xyz` |
 
 
 # ePBS relay list for Platåberget testnet
 
 Here is a list of ePBS relays for the Ethereum Platåberget test network. These are in use since the Glamsterdam hardfork. To add one to your validator client configuration, simply copy and paste the desired relays to your validator client's builder URL parameter.
 
-| Operator | Notes | Relay URL |
-|----------|-------|-----------|
-| [Titan](https://plataberget.titanrelay.xyz/) | | `https://plataberget.titanrelay.xyz` |
-| [Ultra Sound](https://relay-plataberget.ultrasound.money) | | `https://relay-plataberget.ultrasound.money` |
+Trustless bids are paid by the protocol from the builder's staked balance. Trusted bids are paid by the builder in the execution payload, so you have to trust the builder to pay. Trusted bids require an additional setting on your validator client, often `--builder-max-execution-payment` or `max_execution_payment` in its builder configuration, which caps how much it will accept this way. See [ePBS](../validator-clients/epbs.md) for your client's documentation.
 
-# Configuring MEV boost software
+| Operator | Trustless bids | Trusted bids | Notes | Relay URL |
+|----------|----------------|--------------|-------|-----------|
+| [Titan](https://plataberget.titanrelay.xyz/) | ✅ | ✅ | | `https://plataberget.titanrelay.xyz` |
+| [Ultra Sound](https://relay-plataberget.ultrasound.money) | ✅ | ✅ | | `https://relay-plataberget.ultrasound.money` |
 
-If you need help installing and configuring mev-boost on your machine, check out our [Guide on how to prepare a staking machine for the Merge](https://docs.ethstaker.org/guides/legacy-guides/prepare-for-the-merge)
+# Configuring your validator client
+
+For ePBS builder configuration per validator client, and for mev-boost and Commit-Boost, see [ePBS](../validator-clients/epbs.md).
