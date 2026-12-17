@@ -58,7 +58,7 @@ Trustless bids are paid by the protocol from the builder's staked balance. Trust
 | [nflaig](https://builder-hoodi.nflaig.dev/) | ✅ | — | | `https://builder-hoodi.nflaig.dev` |
 | [Titan](https://hoodi.titanrelay.xyz/) | ✅ | ✅ | | `https://hoodi.titanrelay.xyz` |
 | [Ultra Sound](https://relay-hoodi.ultrasound.money/) | ✅ | ✅ | | `https://relay-hoodi.ultrasound.money` |
-| [Zeus](https://hoodi.zeusrelay.xyz/) | — | ✅ | | `https://hoodi.zeusrelay.xyz` |
+| [Zeus](https://hoodi.zeusrelay.xyz/) | ✅ | ✅ | | `https://hoodi.zeusrelay.xyz` |
 | [pk910](https://builder-hoodi.pk910.de/) | ✅ | — | | `https://builder-hoodi.pk910.de` |
 
 # ePBS relay list for Sepolia testnet

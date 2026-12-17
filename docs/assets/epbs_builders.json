@@ -82,7 +82,7 @@
         {
           "name": "Zeus",
           "url": "https://hoodi.zeusrelay.xyz",
-          "trustless_bids": false,
+          "trustless_bids": true,
           "trusted_bids": true
         },
         {
