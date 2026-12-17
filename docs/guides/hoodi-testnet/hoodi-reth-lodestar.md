@@ -212,7 +212,7 @@ Press `Ctrl` + `C` to stop showing those messages.
 
 ### Requesting testnet funds
 
-Requesting or obtaining enough Hoodi ETH to perform your validator deposit can be challenging. We suggest you use the EthStaker #cheap-hoodi-validator free process. Join the [EthStaker Discord server](https://dsc.gg/ethstaker) and use the `/cheap-hoodi-deposit` slash command (start typing the command and it will show up above your input box). From there, follow the instructions from the bot. As an alternative, you can try obtaining 32 Hoodi ETH from this great faucet on https://hoodi-faucet.pk910.de/ . Hoodi ETH was also distributed to many people who previously interacted with the Holesky network. You might already have some Hoodi ETH in your wallet if you used Holesky so check first.
+Requesting or obtaining enough Hoodi ETH to perform your validator deposit can be challenging. You can try obtaining 32 Hoodi ETH from this great faucet on https://hoodi-faucet.pk910.de/ . Hoodi ETH was also distributed to many people who previously interacted with the Holesky network. You might already have some Hoodi ETH in your wallet if you used Holesky so check first.
 
 ## Adding a validator
 
@@ -223,9 +223,9 @@ There are 2 great tools to create your validator keys:
 * GUI based: [Wagyu Key Gen](https://github.com/stake-house/wagyu-key-gen)
 * CLI based: [ethstaker-deposit-cli](https://github.com/ethstaker/ethstaker-deposit-cli)
 
-If you choose the *Wagyu Key Gen* application, make sure to select the *Hoodi* network and follow the instructions provided. If you are using the #cheap-hoodi-validator process, you will need to use `0x4D496CcC28058B1D74B7a19541663E21154f9c84` as your withdrawal address. This is only required for that process. When on Mainnet, you should use a withdrawal address you control if you want to use one.
+If you choose the *Wagyu Key Gen* application, make sure to select the *Hoodi* network and follow the instructions provided. You should use a withdrawal address you control.
 
-If you choose the *ethstaker-deposit-cli* application, here is how to create your validator keys. Make sure to replace the `0x4D496CcC28058B1D74B7a19541663E21154f9c84` withdrawal address with your own address that you control if you need or want to:
+If you choose the *ethstaker-deposit-cli* application, here is how to create your validator keys. Make sure to replace `YOUR_WITHDRAWAL_ADDRESS` with an address that you control:
 
 ```console
 $ cd ~
@@ -233,13 +233,13 @@ $ wget https://github.com/ethstaker/ethstaker-deposit-cli/releases/download/v1.1
 $ tar xvf ethstaker_deposit-cli-08f1e66-linux-amd64.tar.gz
 $ rm ethstaker_deposit-cli-08f1e66-linux-amd64.tar.gz
 $ cd ethstaker_deposit-cli-08f1e66-linux-amd64/
-$ ./deposit new-mnemonic --num_validators 1 --chain hoodi --execution_address 0x4D496CcC28058B1D74B7a19541663E21154f9c84
+$ ./deposit new-mnemonic --num_validators 1 --chain hoodi --execution_address YOUR_WITHDRAWAL_ADDRESS
 $ ls -d $PWD/validator_keys/*
 ```
 
 Make sure to store your keystore password and your mnemonic somewhere safe. You should end up with a deposit file (starts with `deposit_data-` and ends with `.json`) and one or more keystore files (starts with `keystore-` and ends with `.json`), 1 per validator. Copy them around if needed. Make sure your deposit file and your keystore files are in a known and accessible location on your machine.
 
-Next we will need to perform your deposit. If you used the #cheap-hoodi-validator process, you can perform your deposit on https://cheap.hoodi.launchpad.ethstaker.cc/ . If you managed to obtained 32 Hoodi ETH, you can use the official Hoodi launchpad on https://hoodi.launchpad.ethereum.org/ .
+Next we will need to perform your deposit. You can use the [EthStaker Hoodi console](https://hoodi.console.ethstaker.org/dashboard) or the [official Hoodi launchpad](https://hoodi.launchpad.ethereum.org/).
 
 ### Configuring your Lodestar validator client
 
