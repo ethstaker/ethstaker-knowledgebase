@@ -16,10 +16,10 @@ _Answer_ - A VPN server introduces another layer of security. To connect to your
 ### Requirements
 
 * You will need a public static IP address or a DNS for your home network.
-* This tutorial assumes you have Ubuntu Server 22.04 LTS installed and running. If not, no stress! You can follow the below link for a tutorial on how to do that.
+* This tutorial assumes you have Debian or the current LTS release of Ubuntu Server installed and running. EthStaker recommends [Debian](https://www.debian.org/download) to new users, because it patches the kernel more quickly and is better at keeping up with the slew of AI-assisted vulnerability discoveries that started in 2026. If you want to use Ubuntu, no stress! You can follow the below link for a tutorial on how to install it.
 
 <div class="grid">
-  <a href="/tutorials/installing-linux" class="card local">Installing Linux</a>
+  <a href="/tutorials/installing-ubuntu" class="card local">Installing Ubuntu</a>
 </div>
 
 ### Recommendations
@@ -58,10 +58,10 @@ Execute the below three commands
 curl -fsSL https://as-repository.openvpn.net/as-repo-public.gpg | gpg --dearmor > /etc/apt/trusted.gpg.d/as-repo-public.gpg
 ```
 
-* This command will add the OpenVPN access server repository to your machine.
+* This command will add the OpenVPN access server repository for your Debian or Ubuntu release to your machine.
 
 ```
-echo "deb http://as-repository.openvpn.net/as/debian jammy main">/etc/apt/sources.list.d/openvpn-as-repo.list
+echo "deb http://as-repository.openvpn.net/as/debian $(. /etc/os-release && echo "$VERSION_CODENAME") main">/etc/apt/sources.list.d/openvpn-as-repo.list
 ```
 
 * This command will check all configured repositories for updates.

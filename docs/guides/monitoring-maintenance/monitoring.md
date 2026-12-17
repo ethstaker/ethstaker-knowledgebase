@@ -2,7 +2,7 @@
 
 Monitoring your system resources is an important task for any system administrator using any kind of machine whether you are a professional managing a large data center or simply someone tinkering at home.
 
-This guide is meant for people with no or little experience in monitoring. It will show you step by step how to do monitoring on your machine by giving you the instructions to install and configure all the tools needed. It will assume you are using a modern linux distribution with systemd and APT (like Ubuntu 20.04) on a modern x86 CPU (Intel, AMD).
+This guide is meant for people with no or little experience in monitoring. It will show you step by step how to do monitoring on your machine by giving you the instructions to install and configure all the tools needed. It will assume you are using a modern linux distribution with systemd and APT (like Debian or the current LTS release of Ubuntu Server) on a modern x86 CPU (Intel, AMD).
 
 A video tutorial of this guide can be seen on <https://youtu.be/Jkvyd8k_R9Y>.
 

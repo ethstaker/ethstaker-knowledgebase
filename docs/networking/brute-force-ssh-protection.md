@@ -7,7 +7,7 @@ This program will monitor incoming connections and block IP addresses that try t
 ```bash
 sudo apt-get install -y fail2ban
 
-sudo vim /etc/fail2ban/jail.d/ssh.local
+sudo nano /etc/fail2ban/jail.d/ssh.local
 ```
 
 ```bash title="/etc/fail2ban/jail.d/ssh.local"

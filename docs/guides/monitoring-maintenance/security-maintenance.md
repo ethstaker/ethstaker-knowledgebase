@@ -15,11 +15,11 @@ This is not an exhaustive list of all the security practices someone who runs a 
 * Using an operating system that has weak support or that has a weak community.
 * Using an operating system that exposes you to unnecessary risks.
 
-If you do not know which operating system (OS) to use for your staking machine, use [Ubuntu 22.04 Desktop](https://ubuntu.com/download/desktop). If you are familiar with the command line interface (CLI) and manually typing commands in a terminal, I suggest you use [Ubuntu 22.04 Server](https://ubuntu.com/download/server). Ubuntu 22.04 is [a long term support (LTS) release](https://ubuntu.com/blog/what-is-an-ubuntu-lts-release). It will be supported until 2032 which gives you a peace of mind.
+If you do not know which operating system (OS) to use for your staking machine, use Debian. EthStaker recommends [Debian](https://www.debian.org/download) to new users, because it patches the kernel more quickly and is better at keeping up with the slew of AI-assisted vulnerability discoveries that started in 2026. Ubuntu is also used widely by node operators, and we have an [Ubuntu installation guide](../../../tutorials/installing-ubuntu).
 
 While you can use MacOS or Windows to run your staking machine, I would recommend against it. They will expose you to additional risks and they are harder to manage in terms of security and general maintenance.
 
-There are various other good Linux distributions that can work, but the rest of this guide will assume you are using Ubuntu 22.04. If you know what you are doing and you are familiar with Linux, you should still be able to follow even if you used another modern Linux distribution.
+There are various other good Linux distributions that can work, but the rest of this guide will assume you are using Debian or the current LTS release of Ubuntu Server. If you know what you are doing and you are familiar with Linux, you should still be able to follow even if you used another modern Linux distribution.
 
 Installing a modern Linux operating system on your own machine is often as simple as:
 
@@ -66,7 +66,9 @@ If you are using SSH to remotely access your machine, you should [configure your
 * Using a kernel that has vulnerabilities between updates or reboots.
 * Missing important staking rewards during reboots.
 
-Ubuntu and Canonical offers a live patching service called [Livepatch](https://ubuntu.com/security/livepatch) which is free for up to 3 machines.
+Ubuntu and Canonical offers a live patching service called [Livepatch](https://ubuntu.com/security/livepatch) which is free for up to 3 machines. Livepatch is slower to deliver kernel fixes than the regular kernel updates released through `apt`, however.
+
+On both Debian and Ubuntu, your best bet is to use [unattended-upgrades](../../../tutorials/automatic-security-updates) to install security updates automatically, optionally with an automated reboot at a set time so a patched kernel is loaded. If you have multiple machines, stagger their reboots to different times of the day so they are never all offline at once.
 
 ## Limiting the installed applications and running processes
 

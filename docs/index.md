@@ -57,7 +57,7 @@
 ## 📕 Tutorials
 
 * [Solo staking guides](tutorials/solo-staking-guides)
-* [Installing Linux](tutorials/installing-linux)
+* [Installing Ubuntu](tutorials/installing-ubuntu)
 * [Use all available disk space](tutorials/confirm-available-disk-space)
 * [Automatic security updates](tutorials/automatic-security-updates)
 * [Connect with SSH](tutorials/connect-via-ssh)
