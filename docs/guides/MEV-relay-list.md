@@ -56,6 +56,7 @@ Here is a list of ePBS relays for the Ethereum Hoodi test network. These are in 
 | [nflaig](https://builder-hoodi.nflaig.dev/) | | `https://builder-hoodi.nflaig.dev` |
 | [Titan](https://hoodi.titanrelay.xyz/) | | `https://hoodi.titanrelay.xyz` |
 | [Ultra Sound](https://relay-hoodi.ultrasound.money/) | | `https://relay-hoodi.ultrasound.money` |
+| [Zeus](https://hoodi.zeusrelay.xyz/) | | `https://hoodi.zeusrelay.xyz` |
 | [pk910](https://builder-hoodi.pk910.de/) | | `https://builder-hoodi.pk910.de` |
 
 # ePBS relay list for Sepolia testnet
