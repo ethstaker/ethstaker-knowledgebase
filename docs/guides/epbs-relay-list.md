@@ -8,6 +8,7 @@ Trustless bids are paid by the protocol from the builder's staked balance. Trust
 |----------|----------------|--------------|-------|-----------|
 | [Ultra Sound](https://relay.ultrasound.money/) | ✅ | ✅ | No filtering | `https://relay.ultrasound.money` |
 | [Ultra Sound Filtered](https://relay-filtered.ultrasound.money/) | ✅ | ✅ | OFAC filtering | `https://relay-filtered.ultrasound.money` |
+| [Zeus](https://zeusrelay.xyz/) | ✅ | ✅ | No filtering | `https://zeusrelay.xyz` |
 
 # MEV relay list for Mainnet
 
