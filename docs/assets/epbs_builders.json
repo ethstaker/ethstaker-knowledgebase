@@ -96,6 +96,18 @@
     {
       "network": "mainnet",
       "builders": [
+        {
+          "name": "Ultra Sound",
+          "url": "https://relay.ultrasound.money",
+          "trustless_bids": true,
+          "trusted_bids": true
+        },
+        {
+          "name": "Ultra Sound Filtered",
+          "url": "https://relay-filtered.ultrasound.money",
+          "trustless_bids": true,
+          "trusted_bids": true
+        }
       ]
     }
   ]
