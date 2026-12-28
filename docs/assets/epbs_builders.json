@@ -97,6 +97,12 @@
       "network": "mainnet",
       "builders": [
         {
+          "name": "nflaig",
+          "url": "https://builder.nflaig.net",
+          "trustless_bids": true,
+          "trusted_bids": false
+        },
+        {
           "name": "Ultra Sound",
           "url": "https://relay.ultrasound.money",
           "trustless_bids": true,
