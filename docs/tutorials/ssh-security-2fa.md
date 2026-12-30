@@ -12,7 +12,7 @@ SSH can also be configured to require a Google Authenticator code, which means t
     If you **do** manage to lock yourself out, you will need to physically access your node via its local monitor and keyboard to log in and repair the misconfiguration.
 
 
-Start by installing [Google Authenticator (opens new window)](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2\&hl=en\_US\&gl=US)(or a compatible equivalent) on your phone if you don't already have it. For Android users, consider [andOTP (opens new window)](https://play.google.com/store/apps/details?id=org.shadowice.flocke.andotp\&hl=en\_US\&gl=US)which is an open-source alternative that supports password locking and convenient backups.
+Start by installing [Google Authenticator (opens new window)](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2\&hl=en\_US\&gl=US)(or a compatible equivalent) on your phone if you don't already have it. For Android users, consider [Aegis (opens new window)](https://play.google.com/store/apps/details?id=com.beemdevelopment.aegis), which is an open-source alternative that supports password locking and convenient backups.
 
 Next, install the Google Authenticator module on your node with this command:
 

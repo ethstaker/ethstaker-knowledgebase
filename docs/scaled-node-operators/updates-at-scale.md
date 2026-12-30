@@ -37,7 +37,7 @@ A software inventory is a comprehensive record of all software components within
 
 <figure><img src="/assets/img/gitbook/image (1) (1) (1).png" alt=""><figcaption><p>A panel for Lighthouse version distribution</p></figcaption></figure>
 
-* **Third-party tools:** Leverage third-party tools to help manage your software inventory. There are many open-source tools available for generating inventory reports. If you're using Kubernetes, you can use [Kubernetes Inventory Docker image](https://hub.docker.com/r/linkbn/kubernetes-inventory) or [Anchore's k8s-inventory](https://github.com/anchore/k8s-inventory) to help you track client versions in your deployments.
+* **Third-party tools:** Leverage third-party tools to help manage your software inventory. There are many open-source tools available for generating inventory reports.
 * **In-house solution:** Develop a custom in-house solution tailored to your specific needs, such as a simple shell script. Creating a solution that fits your organization's requirements allows for seamless integration with your existing systems and processes.
 
 <figure><img src="/assets/img/gitbook/image (10).png" alt=""><figcaption><p>Gateway.FM in-house tool</p></figcaption></figure>

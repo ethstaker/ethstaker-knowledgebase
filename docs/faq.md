@@ -71,7 +71,7 @@ There are circuit breakers in beacon nodes that select a local payload when cert
 
 Pre-signed exit messages only remain valid for two hard forks. After that, you will need to generate new ones.
 
-This comes from [https://github.com/ethereum/consensus-specs/blob/dev/specs/phase0/beacon-chain#get\_domain](https://github.com/ethereum/consensus-specs/blob/dev/specs/phase0/beacon-chain#get\_domain) and specifically the line:
+This comes from [https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/beacon-chain.md#get\_domain](https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/beacon-chain.md#get\_domain) and specifically the line:
 
 ```
 fork_version = state.fork.previous_version if epoch < state.fork.epoch else state.fork.current_version
@@ -198,7 +198,7 @@ Setting up your own validator for "Solo Home Staking" is not difficult.
 
 You can follow step-by-step [staking guides](../tutorials/solo-staking-guides), which don't take much time at all. See also [time commitment](#what-is-the-time-commitment-for-running-a-validator).
 
-There are pre-configured hardware options like [Dappnode↗](https://dappnode.com/) or [Avado↗](https://ava.do/) which can make things easier and eliminate the need to interact with the command line interface or Linux in general. You can also install the open-source [Dappnode software ↗](https://docs.dappnode.io/user/quick-start/core/installation/) on your own hardware to have a more intuitive staking experience.
+There are pre-configured hardware options like [Dappnode↗](https://dappnode.com/) or [Avado↗](https://ava.do/) which can make things easier and eliminate the need to interact with the command line interface or Linux in general. You can also install the open-source [Dappnode software ↗](https://docs.dappnode.io/docs/user/install/overview/) on your own hardware to have a more intuitive staking experience.
 
 ## What is the time commitment for running a validator?
 
