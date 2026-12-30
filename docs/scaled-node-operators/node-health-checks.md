@@ -4,7 +4,7 @@
 
 To serve as a validator, both CL and EL need to be up to date with the network. There are a couple of techniques of how to check that.
 
-All this health check data should lead to a [monitoring tool](https://github.com/gateway-fm/validator-kb/blob/main/reference/nodes/monitoring) of your choice.
+All this health check data should lead to a [monitoring tool](../monitoring-at-scale) of your choice.
 
 ### Internal health checks
 
@@ -14,15 +14,15 @@ Most of the nodes have exposed health checks APIs, that return `HTTP 5xx` if the
 
 One more strategy is based on the timestamp of the latest block.
 
-For EL that is a response to [`eth_getBlockByNumber("latest", false)`](https://docs.gateway.fm/v/api-docs/ethereum/eth\_getblockbynumber).
+For EL that is a response to [`eth_getBlockByNumber("latest", false)`](https://ethereum.org/developers/docs/apis/json-rpc/#eth_getblockbynumber).
 
 It has a field called `timestamp`. By knowing the timestamp of the block and the block production rate (1 block per 12 seconds), it is possible to see how "old" is the current block of the node.
 
-Since sometimes the block proposals could be missed, it doesn't make sense to keep this threshold too tight, but if it is > 5 minutes old, it makes sense to mark the node as "unhealthy" and notify your [monitoring system](https://github.com/gateway-fm/validator-kb/blob/main/reference/nodes/monitoring).
+Since sometimes the block proposals could be missed, it doesn't make sense to keep this threshold too tight, but if it is > 5 minutes old, it makes sense to mark the node as "unhealthy" and notify your [monitoring system](../monitoring-at-scale).
 
 ### Source Of Truth Checks (Forks)
 
-Finally, the case when the blocks are being synced, but you are on the wrong fork. Detection of that could happen on the EL very easily, by using the block hash returned from [`eth_getBlockByNumber("latest", false)`](https://docs.gateway.fm/v/api-docs/ethereum/eth\_getblockbynumber).
+Finally, the case when the blocks are being synced, but you are on the wrong fork. Detection of that could happen on the EL very easily, by using the block hash returned from [`eth_getBlockByNumber("latest", false)`](https://ethereum.org/developers/docs/apis/json-rpc/#eth_getblockbynumber).
 
 You can compare these hashes across the nodes and also across the external sources of truth.
 

@@ -30,11 +30,11 @@ If you are offline, you will not be able to produce a block. But how often do bl
 
 So, in this example scenario, even if you are offline for 5 days, there's only a small chance you would miss a block proposal. But what happens if you miss a block proposal?
 
-If you miss your block proposal, the [slot](https://github.com/Buttaa/ethstaker/blob/main/help/staking-glossary#slot) that should have contained your block will be empty. Other than the lost [rewards](https://github.com/Buttaa/ethstaker/blob/main/help/rewards/chain-rewards) from missing the block proposal, there are **no penalties or slashing** that occurs from a missed block proposal.
+If you miss your block proposal, the [slot](../../staking-glossary#slot) that should have contained your block will be empty. Other than the lost [rewards](../../rewards/chain-rewards) from missing the block proposal, there are **no penalties or slashing** that occurs from a missed block proposal.
 
 ### Can I be slashed for being offline?
 
-No. Realistically, the only condition that can cause a [slashing event](https://github.com/Buttaa/ethstaker/blob/main/help/staking-glossary#slashable-offenses) is if you run your validator's keys on two nodes at the same time (such as a failover / redundancy setup, where your backup node accidentally turns on while your main node is still running). Don't let this happen, and you won't get slashed. **Slashing cannot occur from being offline for maintenance**.
+No. Realistically, the only condition that can cause a [slashing event](../../staking-glossary#slashable-offenses) is if you run your validator's keys on two nodes at the same time (such as a failover / redundancy setup, where your backup node accidentally turns on while your main node is still running). Don't let this happen, and you won't get slashed. **Slashing cannot occur from being offline for maintenance**.
 
 ## What if I can't recover my validator and/or I want to stop staking?
 
