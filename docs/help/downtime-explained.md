@@ -19,7 +19,7 @@ For a helpful visualization of minor downtime penalties, see the right-side port
 
 ### Inactivity Leak
 
-* As soon as your validator is no longer participating in the network it will start [leaking](../../staking-glossary#inactivity-leak) ETH.
+* As soon as your validator is no longer participating in the network it will start [leaking](../staking-glossary.md#inactivity-leak) ETH.
   * When you are offline, for each missed attestation the inactivity leak might be around -0.000011 ETH (the inactivity leak is slightly less than a successful attestation).
   * For a normal successful attestation, you might be rewarded with 0.000014 ETH.
 * If you have a catastrophic failure and you are not able to get your validator back online for 5 days, then it will take about 5 days of being back online to get back to the same balance as when the failure occurred.
@@ -30,11 +30,11 @@ If you are offline, you will not be able to produce a block. But how often do bl
 
 So, in this example scenario, even if you are offline for 5 days, there's only a small chance you would miss a block proposal. But what happens if you miss a block proposal?
 
-If you miss your block proposal, the [slot](../../staking-glossary#slot) that should have contained your block will be empty. Other than the lost [rewards](../../rewards/chain-rewards) from missing the block proposal, there are **no penalties or slashing** that occurs from a missed block proposal.
+If you miss your block proposal, the [slot](../staking-glossary.md#slot) that should have contained your block will be empty. Other than the lost [rewards](../rewards/chain-rewards.md) from missing the block proposal, there are **no penalties or slashing** that occurs from a missed block proposal.
 
 ### Can I be slashed for being offline?
 
-No. Realistically, the only condition that can cause a [slashing event](../../staking-glossary#slashable-offenses) is if you run your validator's keys on two nodes at the same time (such as a failover / redundancy setup, where your backup node accidentally turns on while your main node is still running). Don't let this happen, and you won't get slashed. **Slashing cannot occur from being offline for maintenance**.
+No. Realistically, the only condition that can cause a [slashing event](../staking-glossary.md#slashable-offenses) is if you run your validator's keys on two nodes at the same time (such as a failover / redundancy setup, where your backup node accidentally turns on while your main node is still running). Don't let this happen, and you won't get slashed. **Slashing cannot occur from being offline for maintenance**.
 
 ## What if I can't recover my validator and/or I want to stop staking?
 

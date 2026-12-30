@@ -37,7 +37,7 @@ There is a practice in every cloud service, called “being on-call”. That mea
   <a href="../../scaled-node-operators/on-call-incidence-response" class="card local">On-Call/Incidence response</a>
 </div>
 
-An example of the on-call policy can be found in this [GitLab On-Call Handbook](https://handbook.gitlab.com/handbook/engineering/on-call/).
+An example of the on-call policy can be found in this [GitLab On-Call Handbook](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/on-call/).
 
 Not all alerts necessitate an on-call response. While on-call duties are a critical component in operations, especially in cloud services, they involve individuals being ready to respond to alerts at any hour, including nights and weekends. This responsibility can be demanding and exhausting, hence the importance of regularly rotating staff in these positions.
 
