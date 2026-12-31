@@ -97,6 +97,12 @@
       "network": "mainnet",
       "builders": [
         {
+          "name": "Flashbots",
+          "url": "https://boost-relay.flashbots.net",
+          "trustless_bids": true,
+          "trusted_bids": true
+        },
+        {
           "name": "nflaig",
           "url": "https://builder.nflaig.net",
           "trustless_bids": true,

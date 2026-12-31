@@ -6,6 +6,7 @@ Trustless bids are paid by the protocol from the builder's staked balance. Trust
 
 | Operator | Trustless bids | Trusted bids | Notes | Relay URL |
 |----------|----------------|--------------|-------|-----------|
+| Flashbots | ✅ | ✅ | OFAC filtering | `https://boost-relay.flashbots.net` |
 | [nflaig](https://builder.nflaig.net/) | ✅ | — | No filtering | `https://builder.nflaig.net` |
 | [Ultra Sound](https://relay.ultrasound.money/) | ✅ | ✅ | No filtering | `https://relay.ultrasound.money` |
 | [Ultra Sound Filtered](https://relay-filtered.ultrasound.money/) | ✅ | ✅ | OFAC filtering | `https://relay-filtered.ultrasound.money` |
@@ -59,7 +60,7 @@ Trustless bids are paid by the protocol from the builder's staked balance. Trust
 |----------|----------------|--------------|-------|-----------|
 | [Aestus](https://hoodi.aestus.live/) | ✅ | ✅ | | `https://hoodi.aestus.live` |
 | [Bombora](https://hoodi.bombora.network/) | ✅ | ✅ | | `https://hoodi.bombora.network` |
-| [Flashbots](https://boost-relay-hoodi.flashbots.net/) | ✅ | ✅ | | `https://boost-relay-hoodi.flashbots.net` |
+| Flashbots | ✅ | ✅ | | `https://boost-relay-hoodi.flashbots.net` |
 | [nflaig](https://builder-hoodi.nflaig.dev/) | ✅ | — | | `https://builder-hoodi.nflaig.dev` |
 | [Titan](https://hoodi.titanrelay.xyz/) | ✅ | ✅ | | `https://hoodi.titanrelay.xyz` |
 | [Ultra Sound](https://relay-hoodi.ultrasound.money/) | ✅ | ✅ | | `https://relay-hoodi.ultrasound.money` |
